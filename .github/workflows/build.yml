@@ -1,7 +1,7 @@
 name: Build APK
 on:
   push:
-    paths-ignore: ['reminder/**', '.github/workflows/reminder.yml']
+    paths-ignore: ['reminder/**', '.github/**']
   workflow_dispatch:
 permissions:
   contents: write

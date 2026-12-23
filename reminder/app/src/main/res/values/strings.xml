@@ -1,0 +1,11 @@
+<resources>
+<string name="app_name" translatable="false">LiteRemind</string>
+<string name="hint">e.g. call mom in 30 minutes</string>
+<string name="once">Once</string>
+<string name="daily">Daily</string>
+<string name="weekly">Weekly</string>
+<string name="delete">Delete</string>
+<string name="snooze">Snooze 10 min</string>
+<string name="empty">No reminders yet</string>
+<string name="past">That time has passed</string>
+</resources>

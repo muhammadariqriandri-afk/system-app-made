@@ -1,0 +1,11 @@
+<resources>
+<string name="app_name" translatable="false">LiteRemind</string>
+<string name="hint">Escribe un recordatorio</string>
+<string name="once">Una vez</string>
+<string name="daily">Cada día</string>
+<string name="weekly">Cada semana</string>
+<string name="delete">Eliminar</string>
+<string name="snooze">Posponer 10 min</string>
+<string name="empty">Sin recordatorios</string>
+<string name="past">Esa hora ya pasó</string>
+</resources>

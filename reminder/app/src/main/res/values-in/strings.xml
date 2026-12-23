@@ -1,0 +1,11 @@
+<resources>
+<string name="app_name" translatable="false">LiteRemind</string>
+<string name="hint">mis. minum obat besok jam 7 pagi</string>
+<string name="once">Sekali</string>
+<string name="daily">Setiap hari</string>
+<string name="weekly">Setiap minggu</string>
+<string name="delete">Hapus</string>
+<string name="snooze">Tunda 10 menit</string>
+<string name="empty">Belum ada pengingat</string>
+<string name="past">Waktu itu sudah lewat</string>
+</resources>

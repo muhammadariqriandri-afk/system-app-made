@@ -1,0 +1,11 @@
+<resources>
+<string name="app_name" translatable="false">LiteRemind</string>
+<string name="hint">اكتب تذكيرًا</string>
+<string name="once">مرة واحدة</string>
+<string name="daily">يوميًا</string>
+<string name="weekly">أسبوعيًا</string>
+<string name="delete">حذف</string>
+<string name="snooze">تأجيل 10 دقائق</string>
+<string name="empty">لا توجد تذكيرات</string>
+<string name="past">هذا الوقت قد مضى</string>
+</resources>

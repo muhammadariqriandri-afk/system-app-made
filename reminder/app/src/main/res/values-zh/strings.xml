@@ -1,0 +1,11 @@
+<resources>
+<string name="app_name" translatable="false">LiteRemind</string>
+<string name="hint">输入提醒内容</string>
+<string name="once">一次</string>
+<string name="daily">每天</string>
+<string name="weekly">每周</string>
+<string name="delete">删除</string>
+<string name="snooze">10 分钟后再提醒</string>
+<string name="empty">暂无提醒</string>
+<string name="past">该时间已过</string>
+</resources>
