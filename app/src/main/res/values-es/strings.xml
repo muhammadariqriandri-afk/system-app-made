@@ -1,0 +1,15 @@
+<resources>
+<string name="app_name" translatable="false">LiteFM</string>
+<string name="search">Buscar</string>
+<string name="copy">Copiar</string>
+<string name="move">Mover</string>
+<string name="rename">Renombrar</string>
+<string name="delete">Eliminar</string>
+<string name="share">Compartir</string>
+<string name="new_folder">Nueva carpeta</string>
+<string name="failed">La operación falló</string>
+<string name="saved">Guardado</string>
+<string name="discard">¿Descartar cambios?</string>
+<string name="cannot_edit">Archivo demasiado grande o no es texto UTF-8</string>
+<string name="all_files">Permite el acceso a todos los archivos para poder administrarlos.</string>
+</resources>

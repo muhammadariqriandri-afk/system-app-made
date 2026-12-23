@@ -1,0 +1,15 @@
+<resources>
+<string name="app_name" translatable="false">LiteFM</string>
+<string name="search">搜索</string>
+<string name="copy">复制</string>
+<string name="move">移动</string>
+<string name="rename">重命名</string>
+<string name="delete">删除</string>
+<string name="share">分享</string>
+<string name="new_folder">新建文件夹</string>
+<string name="failed">操作失败</string>
+<string name="saved">已保存</string>
+<string name="discard">放弃更改？</string>
+<string name="cannot_edit">文件过大或不是 UTF-8 文本</string>
+<string name="all_files">请允许访问所有文件，以便应用管理文件。</string>
+</resources>

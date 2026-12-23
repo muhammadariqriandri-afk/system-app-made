@@ -1,0 +1,15 @@
+<resources>
+<string name="app_name" translatable="false">LiteFM</string>
+<string name="search">بحث</string>
+<string name="copy">نسخ</string>
+<string name="move">نقل</string>
+<string name="rename">إعادة تسمية</string>
+<string name="delete">حذف</string>
+<string name="share">مشاركة</string>
+<string name="new_folder">مجلد جديد</string>
+<string name="failed">فشلت العملية</string>
+<string name="saved">تم الحفظ</string>
+<string name="discard">تجاهل التغييرات؟</string>
+<string name="cannot_edit">الملف كبير جدًا أو ليس نص UTF-8</string>
+<string name="all_files">اسمح بالوصول إلى جميع الملفات ليتمكن التطبيق من إدارتها.</string>
+</resources>
