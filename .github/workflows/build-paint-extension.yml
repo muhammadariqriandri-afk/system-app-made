@@ -15,9 +15,20 @@ jobs:
           node --check paint-extension/paint.js
           node --check paint-extension/background.js
           cd paint-extension
-          for s in 16 48 128; do
-            convert -size 128x128 xc:none -fill '#6750A4' -draw 'circle 64,64 64,2' -fill white -draw 'polygon 88,22 106,40 66,80 48,62' -fill '#FFB300' -draw 'circle 44,86 44,66' -resize ${s}x${s} icon$s.png
-          done
+          python3 - <<'EOF'
+          import struct, zlib
+          def color(x, y):
+              if (x - 44) ** 2 + (y - 86) ** 2 <= 400: return (255, 179, 0, 255)
+              t = max(0, min(1, ((x - 57) * 39 - (y - 71) * 41) / (39 * 39 + 41 * 41)))
+              if (x - 57 - 39 * t) ** 2 + (y - 71 + 41 * t) ** 2 <= 100: return (255, 255, 255, 255)
+              return (103, 80, 164, 255) if (x - 64) ** 2 + (y - 64) ** 2 <= 3844 else (0, 0, 0, 0)
+          def chunk(k, d):
+              return struct.pack('>I', len(d)) + k + d + struct.pack('>I', zlib.crc32(k + d))
+          for s in (16, 48, 128):
+              raw = b''.join(b'\x00' + bytes(v for i in range(s) for v in color((i + .5) * 128 / s, (j + .5) * 128 / s)) for j in range(s))
+              with open(f'icon{s}.png', 'wb') as f:
+                  f.write(b'\x89PNG\r\n\x1a\n' + chunk(b'IHDR', struct.pack('>IIBBBBB', s, s, 8, 6, 0, 0, 0)) + chunk(b'IDAT', zlib.compress(raw)) + chunk(b'IEND', b''))
+          EOF
           zip -r ../LitePaint-extension.zip .
       - name: Publish to Releases
         if: github.ref == 'refs/heads/main'
