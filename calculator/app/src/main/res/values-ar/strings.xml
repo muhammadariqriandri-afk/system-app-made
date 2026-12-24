@@ -1,0 +1,8 @@
+<resources>
+<string name="app_name" translatable="false">LiteCalc</string>
+<string name="history">السجل</string>
+<string name="empty">لا يوجد سجل</string>
+<string name="clear">مسح</string>
+<string name="copied">تم النسخ</string>
+<string name="error">عملية غير صالحة</string>
+</resources>

@@ -1,0 +1,8 @@
+<resources>
+<string name="app_name" translatable="false">LiteCalc</string>
+<string name="history">Historial</string>
+<string name="empty">Sin historial</string>
+<string name="clear">Borrar</string>
+<string name="copied">Copiado</string>
+<string name="error">Expresión no válida</string>
+</resources>

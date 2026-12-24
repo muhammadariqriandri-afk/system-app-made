@@ -1,0 +1,8 @@
+<resources>
+<string name="app_name" translatable="false">LiteCalc</string>
+<string name="history">Riwayat</string>
+<string name="empty">Belum ada riwayat</string>
+<string name="clear">Hapus</string>
+<string name="copied">Disalin</string>
+<string name="error">Perhitungan tidak valid</string>
+</resources>

@@ -1,0 +1,8 @@
+<resources>
+<string name="app_name" translatable="false">LiteCalc</string>
+<string name="history">历史记录</string>
+<string name="empty">暂无记录</string>
+<string name="clear">清除</string>
+<string name="copied">已复制</string>
+<string name="error">算式无效</string>
+</resources>
