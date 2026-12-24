@@ -1,0 +1,27 @@
+name: Build Paint Extension
+on:
+  push:
+    paths: ['paint-extension/**', '.github/workflows/build-paint-extension.yml']
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Check, draw icons, and zip
+        run: |
+          node --check paint-extension/paint.js
+          node --check paint-extension/background.js
+          cd paint-extension
+          for s in 16 48 128; do
+            convert -size 128x128 xc:none -fill '#6750A4' -draw 'circle 64,64 64,2' -fill white -draw 'polygon 88,22 106,40 66,80 48,62' -fill '#FFB300' -draw 'circle 44,86 44,66' -resize ${s}x${s} icon$s.png
+          done
+          zip -r ../LitePaint-extension.zip .
+      - name: Publish to Releases
+        if: github.ref == 'refs/heads/main'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release create "paint-extension-build.${{ github.run_number }}" LitePaint-extension.zip --target "$GITHUB_SHA" --title "LitePaint for Chrome (build ${{ github.run_number }})" --notes "LitePaint as a Chrome extension. Unzip, open chrome://extensions, enable Developer mode, then click Load unpacked and select the unzipped folder."

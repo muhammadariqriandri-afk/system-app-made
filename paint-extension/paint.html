@@ -1,0 +1,23 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>LitePaint</title>
+<link rel="stylesheet" href="paint.css">
+</head>
+<body>
+<header id="top">
+  <span id="actions"></span>
+  <label><span data-t="size"></span> <input id="size" type="range" min="1" max="40" value="4"></label>
+  <label><input id="filled" type="checkbox"> <span data-t="filled"></span></label>
+  <select id="zoom"><option value="0.5">50%</option><option value="1" selected>100%</option><option value="2">200%</option><option value="4">400%</option></select>
+  <select id="format"><option>png</option><option>jpeg</option><option>webp</option></select>
+  <select id="lang"><option value="0">English</option><option value="1">Indonesia</option><option value="2">Español</option><option value="3">العربية</option><option value="4">中文</option></select>
+</header>
+<nav id="tools"></nav>
+<main><canvas id="cv" width="1000" height="650"></canvas></main>
+<footer id="colors"><input id="ink" type="color" value="#000000"></footer>
+<input id="file" type="file" accept="image/*" hidden>
+<script src="paint.js"></script>
+</body>
+</html>
