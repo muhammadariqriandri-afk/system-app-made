@@ -17,4 +17,5 @@ jobs:
         if: github.ref == 'refs/heads/main'
         env:
           GH_TOKEN: ${{ github.token }}
-        run: gh release create "paint-build.${{ github.run_number }}" LitePaint.jar --target "$GITHUB_SHA" --title "LitePaint (build ${{ github.run_number }})" --notes "Lightweight desktop paint app. Requires Java 17 or newer. Run with: java -jar LitePaint.jar"
+        run: |
+          gh release create "paint-build.${{ github.run_number }}" LitePaint.jar --target "$GITHUB_SHA" --title "LitePaint (build ${{ github.run_number }})" --notes "Lightweight desktop paint app. Requires Java 17 or newer. Run with: java -jar LitePaint.jar"
