@@ -1,7 +1,7 @@
 name: Build APK
 on:
   push:
-    paths-ignore: ['reminder/**', 'calculator/**', 'paint/**', 'paint-extension/**', '.github/**']
+    paths-ignore: ['reminder/**', 'calculator/**', 'paint/**', 'paint-extension/**', 'maps/**', '.github/**']
   workflow_dispatch:
 permissions:
   contents: write

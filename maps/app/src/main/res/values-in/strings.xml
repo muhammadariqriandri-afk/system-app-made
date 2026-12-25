@@ -1,0 +1,16 @@
+<resources>
+<string name="app_name" translatable="false">LiteMaps</string>
+<string name="search">Cari tempat</string>
+<string name="name">Nama tempat</string>
+<string name="delete">Hapus</string>
+<string name="empty">Tidak ditemukan</string>
+<string name="failed">Tidak ada koneksi</string>
+<string name="done">Selesai</string>
+<string name="bad_file">File tidak didukung</string>
+<string name="gps_off">Aktifkan lokasi</string>
+<string name="offline">Buka peta offline (MBTiles)</string>
+<string name="gpx">Buka rute GPX</string>
+<string name="export">Ekspor tempat (GPX)</string>
+<string name="format">Format koordinat</string>
+<string name="remove_offline">Hapus data offline</string>
+</resources>

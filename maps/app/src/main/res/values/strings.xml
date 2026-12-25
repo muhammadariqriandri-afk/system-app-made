@@ -1,0 +1,16 @@
+<resources>
+<string name="app_name" translatable="false">LiteMaps</string>
+<string name="search">Search places</string>
+<string name="name">Place name</string>
+<string name="delete">Delete</string>
+<string name="empty">Nothing found</string>
+<string name="failed">No connection</string>
+<string name="done">Done</string>
+<string name="bad_file">Unsupported file</string>
+<string name="gps_off">Turn on location</string>
+<string name="offline">Open offline map (MBTiles)</string>
+<string name="gpx">Open GPX track</string>
+<string name="export">Export places (GPX)</string>
+<string name="format">Coordinate format</string>
+<string name="remove_offline">Clear offline data</string>
+</resources>

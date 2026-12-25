@@ -1,0 +1,16 @@
+<resources>
+<string name="app_name" translatable="false">LiteMaps</string>
+<string name="search">搜索地点</string>
+<string name="name">地点名称</string>
+<string name="delete">删除</string>
+<string name="empty">未找到</string>
+<string name="failed">无网络连接</string>
+<string name="done">完成</string>
+<string name="bad_file">不支持的文件</string>
+<string name="gps_off">请开启定位</string>
+<string name="offline">打开离线地图 (MBTiles)</string>
+<string name="gpx">打开 GPX 轨迹</string>
+<string name="export">导出地点 (GPX)</string>
+<string name="format">坐标格式</string>
+<string name="remove_offline">清除离线数据</string>
+</resources>

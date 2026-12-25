@@ -1,0 +1,16 @@
+<resources>
+<string name="app_name" translatable="false">LiteMaps</string>
+<string name="search">Buscar lugares</string>
+<string name="name">Nombre del lugar</string>
+<string name="delete">Eliminar</string>
+<string name="empty">Sin resultados</string>
+<string name="failed">Sin conexión</string>
+<string name="done">Listo</string>
+<string name="bad_file">Archivo no compatible</string>
+<string name="gps_off">Activa la ubicación</string>
+<string name="offline">Abrir mapa sin conexión (MBTiles)</string>
+<string name="gpx">Abrir ruta GPX</string>
+<string name="export">Exportar lugares (GPX)</string>
+<string name="format">Formato de coordenadas</string>
+<string name="remove_offline">Borrar datos sin conexión</string>
+</resources>
