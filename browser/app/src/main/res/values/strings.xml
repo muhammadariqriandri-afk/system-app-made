@@ -1,0 +1,21 @@
+<resources>
+<string name="app_name" translatable="false">LiteBrowser</string>
+<string name="hint">Search or type address</string>
+<string name="tabs">Tabs</string>
+<string name="new_tab">New tab</string>
+<string name="close_tab">Close tab</string>
+<string name="bookmarks">Bookmarks</string>
+<string name="add_bookmark">Add bookmark</string>
+<string name="history">History</string>
+<string name="desktop">Desktop site</string>
+<string name="find">Find in page</string>
+<string name="share">Share</string>
+<string name="engine">Search engine</string>
+<string name="clear">Clear</string>
+<string name="clear_data">Clear browsing data</string>
+<string name="download">Download file?</string>
+<string name="saved">Done</string>
+<string name="empty">Nothing here yet</string>
+<string name="limit">Tab limit reached</string>
+<string name="unsupported">Cannot open this link</string>
+</resources>

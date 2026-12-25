@@ -1,0 +1,21 @@
+<resources>
+<string name="app_name" translatable="false">LiteBrowser</string>
+<string name="hint">Cari atau ketik alamat</string>
+<string name="tabs">Tab</string>
+<string name="new_tab">Tab baru</string>
+<string name="close_tab">Tutup tab</string>
+<string name="bookmarks">Markah</string>
+<string name="add_bookmark">Tambah markah</string>
+<string name="history">Riwayat</string>
+<string name="desktop">Situs desktop</string>
+<string name="find">Cari di halaman</string>
+<string name="share">Bagikan</string>
+<string name="engine">Mesin pencari</string>
+<string name="clear">Hapus</string>
+<string name="clear_data">Hapus data penjelajahan</string>
+<string name="download">Unduh file?</string>
+<string name="saved">Selesai</string>
+<string name="empty">Masih kosong</string>
+<string name="limit">Batas tab tercapai</string>
+<string name="unsupported">Link ini tidak bisa dibuka</string>
+</resources>

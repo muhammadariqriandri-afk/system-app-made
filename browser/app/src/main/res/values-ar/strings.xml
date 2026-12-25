@@ -1,0 +1,21 @@
+<resources>
+<string name="app_name" translatable="false">LiteBrowser</string>
+<string name="hint">ابحث أو اكتب عنوانًا</string>
+<string name="tabs">علامات التبويب</string>
+<string name="new_tab">تبويب جديد</string>
+<string name="close_tab">إغلاق التبويب</string>
+<string name="bookmarks">الإشارات المرجعية</string>
+<string name="add_bookmark">إضافة إشارة</string>
+<string name="history">السجل</string>
+<string name="desktop">موقع سطح المكتب</string>
+<string name="find">بحث في الصفحة</string>
+<string name="share">مشاركة</string>
+<string name="engine">محرك البحث</string>
+<string name="clear">مسح</string>
+<string name="clear_data">مسح بيانات التصفح</string>
+<string name="download">تنزيل الملف؟</string>
+<string name="saved">تم</string>
+<string name="empty">لا شيء بعد</string>
+<string name="limit">بلغت حد التبويبات</string>
+<string name="unsupported">تعذر فتح الرابط</string>
+</resources>

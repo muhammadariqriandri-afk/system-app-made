@@ -1,0 +1,27 @@
+name: Build Browser APK
+on:
+  push:
+    paths: ['browser/**', '.github/workflows/build-browser.yml']
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: browser
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-java@v4
+        with: { distribution: temurin, java-version: 17 }
+      - uses: gradle/actions/setup-gradle@v4
+        with: { gradle-version: '8.9' }
+      - run: gradle assembleDebug
+      - name: Publish to Releases
+        if: github.ref == 'refs/heads/main'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          cp app/build/outputs/apk/debug/app-debug.apk LiteBrowser-debug.apk
+          gh release create "browser-build.${{ github.run_number }}" LiteBrowser-debug.apk --target "$GITHUB_SHA" --title "LiteBrowser (build ${{ github.run_number }})" --notes "Lightweight web browser with tabs, bookmarks and themes. Debug APK for testing."

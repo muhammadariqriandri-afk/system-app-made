@@ -1,0 +1,21 @@
+<resources>
+<string name="app_name" translatable="false">LiteBrowser</string>
+<string name="hint">Busca o escribe una dirección</string>
+<string name="tabs">Pestañas</string>
+<string name="new_tab">Nueva pestaña</string>
+<string name="close_tab">Cerrar pestaña</string>
+<string name="bookmarks">Marcadores</string>
+<string name="add_bookmark">Añadir marcador</string>
+<string name="history">Historial</string>
+<string name="desktop">Sitio de escritorio</string>
+<string name="find">Buscar en la página</string>
+<string name="share">Compartir</string>
+<string name="engine">Buscador</string>
+<string name="clear">Borrar</string>
+<string name="clear_data">Borrar datos de navegación</string>
+<string name="download">¿Descargar archivo?</string>
+<string name="saved">Listo</string>
+<string name="empty">Aún no hay nada</string>
+<string name="limit">Límite de pestañas</string>
+<string name="unsupported">No se puede abrir este enlace</string>
+</resources>
